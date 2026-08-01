@@ -1,0 +1,143 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fc;
+    color: #333;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid #004080;
+    margin-bottom: 10px;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: #004080;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Table */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+caption {
+    font-size: 22px;
+    font-weight: bold;
+    color: #004080;
+    margin-bottom: 10px;
+}
+
+th {
+    background: #004080;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #f2f7ff;
+}
+
+tr:hover {
+    background: #d9eaff;
+}
+
+/* Result Section */
+.result-info {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* Link */
+.result-info a {
+    display: inline-block;
+    text-decoration: none;
+    background: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.result-info a:hover {
+    background: #218838;
+}
+
+/* Button */
+button {
+    background: #004080;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0066cc;
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    background: #004080;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    caption {
+        font-size: 18px;
+    }
+
+    button,
+    .result-info a {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
